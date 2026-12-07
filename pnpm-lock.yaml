@@ -107,7 +107,7 @@ importers:
         version: 8.74.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       '@vitejs/plugin-react':
         specifier: ^6.3.0
-        version: 6.3.0(vite@8.4.0(@types/node@26.6.11)(esbuild@0.27.7)(jiti@1.21.7)(terser@5.51.4))
+        version: 6.3.0(vite@8.4.1(@types/node@26.6.11)(esbuild@0.27.7)(jiti@1.21.7)(terser@5.51.4))
       autoprefixer:
         specifier: ^10.7.1
         version: 10.7.1(postcss@8.5.34)
@@ -196,11 +196,11 @@ importers:
         specifier: ^6.0.3
         version: 6.0.3
       vite:
-        specifier: ^8.4.0
-        version: 8.4.0(@types/node@26.6.11)(esbuild@0.27.7)(jiti@1.21.7)(terser@5.51.4)
+        specifier: ^8.4.1
+        version: 8.4.1(@types/node@26.6.11)(esbuild@0.27.7)(jiti@1.21.7)(terser@5.51.4)
       vite-plugin-istanbul:
         specifier: ^9.0.1
-        version: 9.0.1(supports-color@8.1.1)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.27.7)(jiti@1.21.7)(terser@5.51.4))
+        version: 9.0.1(supports-color@8.1.1)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.27.7)(jiti@1.21.7)(terser@5.51.4))
       vitepress:
         specifier: ^1.6.4
         version: 1.6.4(@algolia/client-search@5.61.0)(@types/node@26.6.11)(axios@1.21.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(lightningcss@1.33.0)(postcss@8.5.34)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(search-insights@2.17.3)(terser@5.51.4)(types-react@19.0.0-rc.1)(typescript@6.0.3)
@@ -7350,8 +7350,8 @@ packages:
       terser:
         optional: true
 
-  vite@8.4.0:
-    resolution: {integrity: sha512-X2nUJg+9cutlz3hzqyO6p+WTwk9H257DjwAEf9EQYUFrQbDItmetadi9gYmb+l7VDy4r3VXLUnmLTwuPmzejDw==}
+  vite@8.4.1:
+    resolution: {integrity: sha512-2bl8n3+GkKBKQQR8CZC+t+3NvjWCBNh9S0Dbfu7hr7+Jjeg71jcZk7uKF6mo8GZXjIws+Nl6jhvAfHUO320VuQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -10386,10 +10386,10 @@ snapshots:
   '@unrs/resolver-binding-win32-x64-msvc@1.12.2':
     optional: true
 
-  '@vitejs/plugin-react@6.3.0(vite@8.4.0(@types/node@26.6.11)(esbuild@0.27.7)(jiti@1.21.7)(terser@5.51.4))':
+  '@vitejs/plugin-react@6.3.0(vite@8.4.1(@types/node@26.6.11)(esbuild@0.27.7)(jiti@1.21.7)(terser@5.51.4))':
     dependencies:
       '@rolldown/pluginutils': 1.0.1
-      vite: 8.4.0(@types/node@26.6.11)(esbuild@0.27.7)(jiti@1.21.7)(terser@5.51.4)
+      vite: 8.4.1(@types/node@26.6.11)(esbuild@0.27.7)(jiti@1.21.7)(terser@5.51.4)
 
   '@vitejs/plugin-vue@5.2.4(vite@5.4.21(@types/node@26.6.11)(lightningcss@1.33.0)(terser@5.51.4))(vue@3.5.44(typescript@6.0.3))':
     dependencies:
@@ -16002,7 +16002,7 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.3
 
-  vite-plugin-istanbul@9.0.1(supports-color@8.1.1)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.27.7)(jiti@1.21.7)(terser@5.51.4)):
+  vite-plugin-istanbul@9.0.1(supports-color@8.1.1)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.27.7)(jiti@1.21.7)(terser@5.51.4)):
     dependencies:
       '@babel/generator': 7.29.12
       '@istanbuljs/load-nyc-config': 1.1.0
@@ -16012,7 +16012,7 @@ snapshots:
       picocolors: 1.1.1
       source-map: 0.7.6
       test-exclude: 8.0.0
-      vite: 8.4.0(@types/node@26.6.11)(esbuild@0.27.7)(jiti@1.21.7)(terser@5.51.4)
+      vite: 8.4.1(@types/node@26.6.11)(esbuild@0.27.7)(jiti@1.21.7)(terser@5.51.4)
     transitivePeerDependencies:
       - supports-color
 
@@ -16027,7 +16027,7 @@ snapshots:
       lightningcss: 1.33.0
       terser: 5.51.4
 
-  vite@8.4.0(@types/node@26.6.11)(esbuild@0.27.7)(jiti@1.21.7)(terser@5.51.4):
+  vite@8.4.1(@types/node@26.6.11)(esbuild@0.27.7)(jiti@1.21.7)(terser@5.51.4):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
