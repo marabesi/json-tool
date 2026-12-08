@@ -59,7 +59,7 @@
     "@vitejs/plugin-react": "^6.3.0",
     "autoprefixer": "^10.7.1",
     "babel-jest": "^30.5.2",
-    "chromatic": "^18.15.5",
+    "chromatic": "^18.17.0",
     "concurrently": "^10.1.0",
     "coveralls-next": "^6.0.2",
     "cypress": "^16.5.0",
