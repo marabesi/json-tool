@@ -18,7 +18,7 @@
     "@codemirror/search": "^6.7.3",
     "@codemirror/state": "^6.7.6",
     "@codemirror/view": "^6.44.3",
-    "@uiw/codemirror-theme-duotone": "^4.25.14",
+    "@uiw/codemirror-theme-duotone": "^4.25.15",
     "@uiw/react-codemirror": "^4.25.14",
     "format-to-json": "^4.0.0",
     "react": "^19.3.1",
