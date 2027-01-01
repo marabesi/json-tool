@@ -19,7 +19,7 @@
     "@codemirror/state": "^6.7.6",
     "@codemirror/view": "^6.44.5",
     "@uiw/codemirror-theme-duotone": "^4.25.19",
-    "@uiw/react-codemirror": "^4.25.16",
+    "@uiw/react-codemirror": "^4.25.19",
     "format-to-json": "^4.0.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
